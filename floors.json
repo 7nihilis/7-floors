@@ -1,0 +1,103 @@
+{
+  "aliens_bar": {
+    "description": "A dim alien bar. A bartender with three eyes and six arms dries six glasses at once and gives you a dirty look.",
+    "objects": {
+      "bar_case": {"inside": null, "needs": null, "text": "There is a sticky key in the case under the counter.", "gives": "storage_key"},
+      "toilet_room": {"inside": null, "needs": null, "text": "Someone drew a cartoon of the bartender on the mirror in lipstick. Both of his heads are grinning.", "gives": null},
+      "storage_room": {"inside": null, "needs": "storage_key", "text": "This is where the bartender keeps his shoes. One outfit for one person: exactly four boots. A case sits in the corner.", "gives": null},
+      "storage_case": {"inside": "storage_room", "needs": null, "text": "A silver key turns up under the peanut shells.", "gives": "office_key"},
+      "office_room": {"inside": null, "needs": "office_key", "text": "A note on the wall says: 'I always forget the code, so I look at myself. My eyes, my arms, my legs, my heads. In that order.'", "gives": null}
+    },
+    "clue": "office_room",
+    "code": "3642",
+    "prev": null,
+    "next": "aliens_casino",
+    "next_needs": null
+  },
+  "aliens_casino": {
+    "description": "A neon-lit alien casino. Clinking chips, green smoke, and a dealer who doesn't even hide that he cheats.",
+    "objects": {
+      "slot_case": {"inside": null, "needs": null, "text": "The cash box of a broken slot machine. One shiny VIP token is still inside.", "gives": "vip_token"},
+      "vip_room": {"inside": null, "needs": "vip_token", "text": "Velvet seats and empty glasses. A leather bag lies on the table.", "gives": null},
+      "vip_case": {"inside": "vip_room", "needs": null, "text": "The bag holds a security guard's card. The face in the photo is very unhappy.", "gives": "security_card"},
+      "security_room": {"inside": null, "needs": "security_card", "text": "A half-finished game of solitaire lies on the desk, and the last card was a cheat. Next to it, a sheet with the latest roulette numbers: 1, 1, 2, 3, 5, 8, ?, ? Below it: 'Write the next two side by side.'", "gives": null}
+    },
+    "clue": "security_room",
+    "code": "1321",
+    "prev": "aliens_bar",
+    "next": "trench_asylum",
+    "next_needs": null
+  },
+  "trench_asylum": {
+    "description": "An asylum built inside war trenches. Sandbags, barbed wire, and a nurse in a helmet counting to herself.",
+    "objects": {
+      "dormitory_room": {"inside": null, "needs": null, "text": "Exactly eight beds, all made to military standard. There is a case under one of them.", "gives": null},
+      "dormitory_case": {"inside": "dormitory_room", "needs": null, "text": "A gas mask. Someone taped a key inside it.", "gives": "ward_key"},
+      "therapy_room": {"inside": null, "needs": "ward_key", "text": "Five chairs in a circle, looking like they are not on speaking terms. A briefcase stands in the middle.", "gives": null},
+      "therapy_case": {"inside": "therapy_room", "needs": null, "text": "Patient files and an iron key. All of the files belong to the nurse.", "gives": "bunker_key"},
+      "bunker_room": {"inside": null, "needs": "bunker_key", "text": "Two radios crackle in the bunker. They may be talking to each other. An ammo crate stands in the corner.", "gives": null},
+      "bunker_case": {"inside": "bunker_room", "needs": null, "text": "The nurse's handwriting: 'Beds, chairs, radios. Then the last digit of all three added together.'", "gives": null}
+    },
+    "clue": "bunker_case",
+    "code": "8525",
+    "prev": "aliens_casino",
+    "next": "rhinos_butcher",
+    "next_needs": null
+  },
+  "rhinos_butcher": {
+    "description": "A butcher shop run by a rhino. He straightens his apron and tells you, very seriously, that he is a vegetarian.",
+    "objects": {
+      "freezer_room": {"inside": null, "needs": null, "text": "Freezing cold. Giant carrots hang from the meat hooks. There is a case on the shelf.", "gives": null},
+      "freezer_case": {"inside": "freezer_room", "needs": null, "text": "A cellar key, hidden among the frozen peas.", "gives": "cellar_key"},
+      "cellar_room": {"inside": null, "needs": "cellar_key", "text": "A blackboard in the cellar says: 'A carrot costs 2 gold. A cabbage costs 3 times a carrot. A melon costs 3 less than 2 cabbages. Code: carrot, cabbage, melon, then cabbage again.'", "gives": null}
+    },
+    "clue": "cellar_room",
+    "code": "2696",
+    "prev": "trench_asylum",
+    "next": "ericas_maze",
+    "next_needs": null
+  },
+  "ericas_maze": {
+    "description": "A maze of mirrors. Erica waves at you from every corner, always from the wrong side. A mirrored vault is set in the wall.",
+    "objects": {
+      "mirror_room": {"inside": null, "needs": null, "text": "Three cases stand among the mirrors: red, blue and black. Erica giggles: 'You need all three!'", "gives": null},
+      "red_case": {"inside": "mirror_room", "needs": null, "text": "A note: 'The first digit is as many as the fingers on one hand.'", "gives": null},
+      "blue_case": {"inside": "mirror_room", "needs": null, "text": "A note: 'The last digit is two less than the first.'", "gives": null},
+      "black_case": {"inside": "mirror_room", "needs": null, "text": "A glass key and a note: 'The vault knows the two digits in the middle.'", "gives": "glass_key"},
+      "mirror_vault": {"inside": null, "needs": "glass_key", "text": "The mirror inside the vault reads 71. Erica whispers: 'Everything is backwards in a mirror.'", "gives": null}
+    },
+    "clue": "mirror_vault",
+    "code": "5173",
+    "prev": "rhinos_butcher",
+    "next": "glacier_inn",
+    "next_needs": null
+  },
+  "glacier_inn": {
+    "description": "An inn carved into a glacier. The penguin at the front desk offers you a blanket instead of a key. Three vaults are set in the wall: bronze, silver and gold.",
+    "objects": {
+      "fireplace_room": {"inside": null, "needs": null, "text": "Blue ice burns in the fireplace and nobody explains it. Three clocks on the mantel show 4, 7 and 1, in that order. A suitcase sits in front of the fire.", "gives": null},
+      "fireplace_case": {"inside": "fireplace_room", "needs": null, "text": "Woolly socks, an ice pick and a note: 'The bronze vault loves clocks, but from smallest to largest.'", "gives": "ice_pick"},
+      "bronze_vault": {"inside": null, "needs": "ice_pick", "text": "You break the ice, enter the code, and the door creaks open. There is a suite key inside.", "gives": "suite_key", "code": "147"},
+      "suite_room": {"inside": null, "needs": "suite_key", "text": "A frozen honeymoon suite. The door says 36. Two pillows on the bed, and one of them has a small bag on it instead of a chocolate.", "gives": null},
+      "suite_case": {"inside": "suite_room", "needs": null, "text": "A silver key and a postcard: 'Silver vault: multiply the door number by the pillows. It wants three digits, so put a zero in front.'", "gives": "silver_key"},
+      "silver_vault": {"inside": null, "needs": "silver_key", "text": "A fish, a golden key and a receipt. The fish belongs to the penguin, better leave it alone. The receipt says: 'Golden vault = bronze + silver.'", "gives": "golden_key", "code": "072"},
+      "golden_vault": {"inside": null, "needs": "golden_key", "text": "A master keycard and the guest book: 'We arrived on the 9th and stayed 5 nights. The code is the day we arrived and the day we left, two digits each.'", "gives": "master_keycard", "code": "219"}
+    },
+    "clue": "golden_vault",
+    "code": "0914",
+    "prev": "ericas_maze",
+    "next": "vault_room",
+    "next_needs": "master_keycard"
+  },
+  "vault_room": {
+    "description": "The basement. Cold and silent. A giant vault in the wall wants a 6-digit code, and a small case lies on the floor.",
+    "objects": {
+      "old_case": {"inside": null, "needs": null, "text": "A single sheet of paper: 'Six floors, six digits. The last digit of every floor's code, from the bar upwards.'", "gives": null}
+    },
+    "clue": "old_case",
+    "code": "215634",
+    "prev": "glacier_inn",
+    "next": "WIN",
+    "next_needs": null
+  }
+}
